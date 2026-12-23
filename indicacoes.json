@@ -1,0 +1,298 @@
+{
+ "skills/agentes/claude/model-effort-router": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/claude/orca-cli": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/claude/orca-computer-use": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/claude/orchestration": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/claude/skill-creator": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/gemini/claude-executor": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/gemini/diagnosing-superpowers": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/gemini/dispatching-parallel-agents": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/gemini/handoff": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/gemini/orca-cli": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/gemini/orca-computer-use": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/gemini/orchestration": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/gemini/subagent-driven-development": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/gemini/using-superpowers": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/agentes/gemini/writing-skills": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/app-performance-audit": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/graphify": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/mcp-builder": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/ponytail": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/ponytail-audit": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/ponytail-debt": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/ponytail-gain": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/ponytail-help": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/ponytail-review": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/security-and-hardening": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/systematic-debugging": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/claude/webapp-testing": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/gemini/finishing-a-development-branch": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/gemini/receiving-code-review": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/gemini/requesting-code-review": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/gemini/systematic-debugging": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/gemini/test-driven-development": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/gemini/using-git-worktrees": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/codigo/gemini/verification-before-completion": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/design/claude/algorithmic-art": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/design/claude/brand-guidelines": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/design/claude/canvas-design": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/design/claude/emil-design-eng": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/design/claude/frontend-design": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/design/claude/image-generation": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/design/claude/slack-gif-creator": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/design/claude/theme-factory": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/design/claude/web-artifacts-builder": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/design/gemini/gui-choices": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/dia-a-dia/claude/android-widget-builder": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/dia-a-dia/claude/built-in-browser": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/dia-a-dia/claude/chrome-browser": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/dia-a-dia/claude/computer-use": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/dia-a-dia/claude/deep-research": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/dia-a-dia/claude/import-memory": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/dia-a-dia/claude/iphone-widget-builder": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/dia-a-dia/claude/morning": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/documentos/claude/docs": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/documentos/claude/docx": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/documentos/claude/google-workspace": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/documentos/claude/pdf": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/documentos/claude/pptx": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/documentos/claude/xlsx": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/escrita/claude/doc-coauthoring": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/escrita/claude/internal-comms": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/escrita/gemini/caveman": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/escrita/gemini/caveman-commit": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/escrita/gemini/caveman-help": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/escrita/gemini/caveman-review": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/escrita/gemini/ultracave": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/planejamento/gemini/brainstorming": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/planejamento/gemini/executing-plans": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "skills/planejamento/gemini/writing-plans": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "plugins/codigo/claude/code-review": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "plugins/codigo/claude/ponytail": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "plugins/design/claude/frontend-design": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "plugins/geral/claude/example-skills": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "configs/geral/claude/regras-planejador": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ },
+ "configs/geral/gemini/ponte-com-claude": {
+  "pessoa": "Guigu",
+  "em": "2026-12-23T21:10:00.408Z"
+ }
+}
