@@ -16,6 +16,10 @@ Uma coleção de **skills, plugins e configurações de IA** que a gente usa e r
 
 ## Ver a coleção
 
+**Abra este link:** https://holmgds-gui.github.io/SkillStash/
+
+Para ver sem internet ou instalar uma skill, baixe a coleção:
+
 1. Nesta página, clique no botão verde **Code** e depois em **Download ZIP**.
 2. Extraia o ZIP.
 3. Abra a pasta e dê dois cliques em `index.html`.

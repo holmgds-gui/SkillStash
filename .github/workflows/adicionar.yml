@@ -7,6 +7,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pages: write
 concurrency: adicionar-skill
 jobs:
   adicionar:
@@ -31,6 +32,10 @@ jobs:
           git add -A
           git commit -m "Adiciona skill indicada em #$NUMERO"
           git push
+      # O GitHub não atualiza a página sozinho quando quem envia é o robô.
+      - name: Atualizar a página pública
+        continue-on-error: true
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
       - name: Avisar que entrou
         run: gh issue close "$NUMERO" --comment "$(cat "$RESULTADO")"
       - name: Avisar que não deu certo
