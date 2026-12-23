@@ -259,7 +259,7 @@ function linha(i, comPessoa) {
       el('div', { className: 'lado' }, github(i), ...(comPessoa ? [el('div', { className: 'indica' }, ...i.pessoas.map(etiqueta))] : []))),
     el('div', { className: 'dentro' }, ...i.versoes.map(versao),
       ...(i.repo ? [el('a', { href: `https://github.com/${i.repo}`, target: '_blank', rel: 'noopener' }, `Ver ${i.repo} no GitHub`)] : []),
-      ...(instala ? [el('p', { className: 'nota' }, 'Rode o comando dentro da pasta do SkillStash, no PowerShell ou no Linux/Mac. A pasta de destino precisa existir. Para atualizar uma skill, apague a versão antiga antes.')] : [])))
+      ...(instala ? [el('p', { className: 'nota' }, ...(location.protocol === 'https:' ? [el('a', { href: `${REPO}/archive/refs/heads/main.zip` }, 'Baixe o SkillStash'), ' e extraia o ZIP. '] : []), 'Rode o comando dentro da pasta do SkillStash, no PowerShell ou no Linux/Mac. A pasta de destino precisa existir. Para atualizar uma skill, apague a versão antiga antes.')] : [])))
   detalhes.dataset.item = i.nome
   return detalhes
 }
