@@ -1,0 +1,41 @@
+# Quando o dono coloca a etiqueta "aprovada" numa indicação, a skill entra sozinha no SkillStash.
+# Só quem tem acesso ao repositório consegue colocar etiquetas.
+name: Adicionar skill aprovada
+on:
+  issues:
+    types: [labeled]
+permissions:
+  contents: write
+  issues: write
+concurrency: adicionar-skill
+jobs:
+  adicionar:
+    if: github.event.label.name == 'aprovada'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMERO: ${{ github.event.issue.number }}
+    steps:
+      - run: echo "RESULTADO=$RUNNER_TEMP/resultado.txt" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Baixar a skill e atualizar a página
+        env:
+          PEDIDO: ${{ github.event.issue.body }}
+        run: node adicionar.cjs --pedido
+      - name: Salvar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Adiciona skill indicada em #$NUMERO"
+          git push
+      - name: Avisar que entrou
+        run: gh issue close "$NUMERO" --comment "$(cat "$RESULTADO")"
+      - name: Avisar que não deu certo
+        if: failure()
+        run: |
+          [ -s "$RESULTADO" ] || echo "Não deu certo. Veja os detalhes na aba Actions." > "$RESULTADO"
+          gh issue comment "$NUMERO" --body "$(cat "$RESULTADO") Corrija o texto da indicação, tire a etiqueta aprovada e coloque de novo."
+          gh issue edit "$NUMERO" --remove-label aprovada

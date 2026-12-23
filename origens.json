@@ -1,0 +1,320 @@
+{
+ "itens": {
+  "plugins/code-review": {
+   "repo": "anthropics/claude-plugins-official",
+   "pasta": "plugins/code-review",
+   "lancamento": "2025-11-20"
+  },
+  "plugins/example-skills": {
+   "repo": "anthropics/skills",
+   "pasta": ".claude-plugin",
+   "lancamento": "2025-10-16"
+  },
+  "plugins/frontend-design": {
+   "repo": "anthropics/claude-plugins-official",
+   "pasta": "plugins/frontend-design",
+   "lancamento": "2025-11-20"
+  },
+  "plugins/ponytail": {
+   "repo": "DietrichGebert/ponytail",
+   "pasta": ".claude-plugin",
+   "lancamento": "2026-06-12"
+  },
+  "skills/algorithmic-art": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/algorithmic-art",
+   "lancamento": "2025-10-16"
+  },
+  "skills/brainstorming": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/brainstorming",
+   "lancamento": "2025-10-16"
+  },
+  "skills/brand-guidelines": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/brand-guidelines",
+   "lancamento": "2025-10-16"
+  },
+  "skills/canvas-design": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/canvas-design",
+   "lancamento": "2025-10-16"
+  },
+  "skills/caveman": {
+   "repo": "JuliusBrussee/caveman",
+   "pasta": "skills/caveman",
+   "lancamento": "2026-04-04"
+  },
+  "skills/caveman-commit": {
+   "repo": "JuliusBrussee/caveman",
+   "pasta": "skills/caveman-commit",
+   "lancamento": "2026-04-08"
+  },
+  "skills/caveman-help": {
+   "repo": "JuliusBrussee/caveman",
+   "pasta": "skills/caveman-help",
+   "lancamento": "2026-04-11"
+  },
+  "skills/caveman-review": {
+   "repo": "JuliusBrussee/caveman",
+   "pasta": "skills/caveman-review",
+   "lancamento": "2026-04-08"
+  },
+  "skills/diagnosing-superpowers": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/diagnosing-superpowers",
+   "lancamento": "2026-09-19"
+  },
+  "skills/dispatching-parallel-agents": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/dispatching-parallel-agents",
+   "lancamento": "2025-10-16"
+  },
+  "skills/doc-coauthoring": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/doc-coauthoring",
+   "lancamento": "2025-12-04"
+  },
+  "skills/docx": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/docx",
+   "lancamento": "2025-10-16"
+  },
+  "skills/emil-design-eng": {
+   "repo": "emilkowalski/skills",
+   "pasta": "skills/emil-design-eng",
+   "lancamento": "2026-03-16"
+  },
+  "skills/executing-plans": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/executing-plans",
+   "lancamento": "2025-10-16"
+  },
+  "skills/finishing-a-development-branch": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/finishing-a-development-branch",
+   "lancamento": "2025-10-16"
+  },
+  "skills/frontend-design": {
+   "repo": "anthropics/claude-plugins-official",
+   "pasta": "plugins/frontend-design/skills/frontend-design",
+   "lancamento": "2025-11-20"
+  },
+  "skills/graphify": {
+   "repo": "Graphify-Labs/graphify",
+   "pasta": "skills/graphify",
+   "lancamento": "2026-04-04"
+  },
+  "skills/handoff": {
+   "repo": "mattpocock/skills",
+   "pasta": "skills/productivity/handoff",
+   "lancamento": "2026-05-11"
+  },
+  "skills/image-generation": {
+   "repo": "ahmedraza28/image-generation-skill",
+   "pasta": "skills/image-generation",
+   "lancamento": "2026-04-27"
+  },
+  "skills/internal-comms": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/internal-comms",
+   "lancamento": "2025-10-16"
+  },
+  "skills/mcp-builder": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/mcp-builder",
+   "lancamento": "2025-10-16"
+  },
+  "skills/orca-cli": {
+   "repo": "stablyai/orca",
+   "pasta": "skills/orca-cli",
+   "lancamento": "2026-04-03"
+  },
+  "skills/orca-computer-use": {
+   "repo": "stablyai/orca",
+   "pasta": "skills/orca-computer-use",
+   "lancamento": "2026-11-03"
+  },
+  "skills/orchestration": {
+   "repo": "stablyai/orca",
+   "pasta": "skills/orchestration",
+   "lancamento": "2026-04-28"
+  },
+  "skills/pdf": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/pdf",
+   "lancamento": "2025-10-16"
+  },
+  "skills/ponytail": {
+   "repo": "DietrichGebert/ponytail",
+   "pasta": "skills/ponytail",
+   "lancamento": "2026-06-12"
+  },
+  "skills/ponytail-audit": {
+   "repo": "DietrichGebert/ponytail",
+   "pasta": "skills/ponytail-audit",
+   "lancamento": "2026-06-14"
+  },
+  "skills/ponytail-debt": {
+   "repo": "DietrichGebert/ponytail",
+   "pasta": "skills/ponytail-debt",
+   "lancamento": "2026-06-15"
+  },
+  "skills/ponytail-gain": {
+   "repo": "DietrichGebert/ponytail",
+   "pasta": "skills/ponytail-gain",
+   "lancamento": "2026-06-18"
+  },
+  "skills/ponytail-help": {
+   "repo": "DietrichGebert/ponytail",
+   "pasta": "skills/ponytail-help",
+   "lancamento": "2026-06-12"
+  },
+  "skills/ponytail-review": {
+   "repo": "DietrichGebert/ponytail",
+   "pasta": "skills/ponytail-review",
+   "lancamento": "2026-06-12"
+  },
+  "skills/pptx": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/pptx",
+   "lancamento": "2025-10-16"
+  },
+  "skills/receiving-code-review": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/receiving-code-review",
+   "lancamento": "2025-10-16"
+  },
+  "skills/requesting-code-review": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/requesting-code-review",
+   "lancamento": "2025-10-16"
+  },
+  "skills/security-and-hardening": {
+   "repo": "addyosmani/agent-skills",
+   "pasta": "skills/security-and-hardening",
+   "lancamento": "2026-02-15"
+  },
+  "skills/skill-creator": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/skill-creator",
+   "lancamento": "2025-10-16"
+  },
+  "skills/slack-gif-creator": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/slack-gif-creator",
+   "lancamento": "2025-10-16"
+  },
+  "skills/subagent-driven-development": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/subagent-driven-development",
+   "lancamento": "2025-10-16"
+  },
+  "skills/systematic-debugging": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/systematic-debugging",
+   "lancamento": "2025-10-16"
+  },
+  "skills/test-driven-development": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/test-driven-development",
+   "lancamento": "2025-10-16"
+  },
+  "skills/theme-factory": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/theme-factory",
+   "lancamento": "2025-10-16"
+  },
+  "skills/ultracave": {
+   "repo": "JuliusBrussee/caveman",
+   "pasta": "skills/ultracave",
+   "lancamento": "2026-10-02"
+  },
+  "skills/using-git-worktrees": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/using-git-worktrees",
+   "lancamento": "2025-10-16"
+  },
+  "skills/using-superpowers": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/using-superpowers",
+   "lancamento": "2025-10-16"
+  },
+  "skills/verification-before-completion": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/verification-before-completion",
+   "lancamento": "2025-10-16"
+  },
+  "skills/web-artifacts-builder": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/web-artifacts-builder",
+   "lancamento": "2025-10-16"
+  },
+  "skills/webapp-testing": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/webapp-testing",
+   "lancamento": "2025-10-16"
+  },
+  "skills/writing-plans": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/writing-plans",
+   "lancamento": "2025-10-16"
+  },
+  "skills/writing-skills": {
+   "repo": "obra/superpowers",
+   "pasta": "skills/writing-skills",
+   "lancamento": "2025-10-16"
+  },
+  "skills/xlsx": {
+   "repo": "anthropics/skills",
+   "pasta": "skills/xlsx",
+   "lancamento": "2025-10-16"
+  }
+ },
+ "estrelas": {
+  "anthropics/claude-plugins-official": {
+   "total": 50505,
+   "em": "2026-12-23T21:03:42.814Z"
+  },
+  "anthropics/skills": {
+   "total": 211270,
+   "em": "2026-12-23T21:03:42.831Z"
+  },
+  "DietrichGebert/ponytail": {
+   "total": 218795,
+   "em": "2026-12-23T21:03:42.847Z"
+  },
+  "obra/superpowers": {
+   "total": 342850,
+   "em": "2026-12-23T21:03:42.876Z"
+  },
+  "JuliusBrussee/caveman": {
+   "total": 128429,
+   "em": "2026-12-23T21:03:42.908Z"
+  },
+  "emilkowalski/skills": {
+   "total": 67666,
+   "em": "2026-12-23T21:03:42.938Z"
+  },
+  "Graphify-Labs/graphify": {
+   "total": 164336,
+   "em": "2026-12-23T21:03:43.219Z"
+  },
+  "mattpocock/skills": {
+   "total": 356150,
+   "em": "2026-12-23T21:03:43.237Z"
+  },
+  "ahmedraza28/image-generation-skill": {
+   "total": 8,
+   "em": "2026-12-23T21:03:43.252Z"
+  },
+  "stablyai/orca": {
+   "total": 207601,
+   "em": "2026-12-23T21:03:43.269Z"
+  },
+  "addyosmani/agent-skills": {
+   "total": 126466,
+   "em": "2026-12-23T21:03:43.284Z"
+  }
+ }
+}

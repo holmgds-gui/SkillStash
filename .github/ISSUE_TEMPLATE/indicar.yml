@@ -1,0 +1,51 @@
+name: Indicar uma skill
+description: Preencha e envie. Depois de aprovada, ela entra sozinha no SkillStash.
+title: "Indicação: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por indicar! Leva menos de 2 minutos.
+        O que você escrever aqui fica público.
+  - type: input
+    id: link
+    attributes:
+      label: Link da skill no GitHub
+      description: Abra a pasta da skill no GitHub (a que tem o arquivo SKILL.md) e copie o endereço do navegador.
+      placeholder: https://github.com/obra/superpowers/tree/main/skills/brainstorming
+    validations:
+      required: true
+  - type: input
+    id: nome
+    attributes:
+      label: Seu nome
+      description: É o nome que aparece na pasta de quem indicou. Pode ser apelido.
+    validations:
+      required: true
+  - type: dropdown
+    id: tema
+    attributes:
+      label: Tema
+      options: [Design, Código, Agentes, Planejamento, Escrita, Documentos, Dia a dia, Geral]
+    validations:
+      required: true
+  - type: dropdown
+    id: ia
+    attributes:
+      label: Para qual IA?
+      options: [Claude, Gemini, Grok]
+    validations:
+      required: true
+  - type: input
+    id: descricao
+    attributes:
+      label: O que ela faz?
+      description: Uma frase curta e simples.
+      placeholder: Conversa sobre a ideia antes de começar a construir.
+    validations:
+      required: true
+  - type: input
+    id: porque
+    attributes:
+      label: Por que você indica?
+      placeholder: Uso toda semana e acerta de primeira.
