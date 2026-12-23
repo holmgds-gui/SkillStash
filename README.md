@@ -47,7 +47,7 @@ Qualquer pessoa pode indicar. Só precisa de uma conta grátis no GitHub.
 
    `https://github.com/obra/superpowers/tree/main/skills/brainstorming`
 
-2. **Preencha o formulário.** [Clique aqui para abrir](https://github.com/holmgds-gui/SkillStash/issues/new?template=indicar.yml), cole o link e responda às perguntas.
+2. **Preencha o formulário.** [Clique aqui para abrir](https://github.com/holmgds-gui/SkillStash/issues/new?template=indicar.yml), cole o link e responda às perguntas. Se nenhum tema combinar, escolha **Outro** e escreva o nome: a pasta nova é criada sozinha.
 3. **Espere a aprovação.** Quando o dono aprovar, a skill entra sozinha, numa pasta com o seu nome.
 
 O que você escreve no formulário fica público.
@@ -68,7 +68,7 @@ cd SkillStash
 node adicionar.cjs https://github.com/obra/superpowers/tree/main/skills/brainstorming --tema planejamento --nome "Seu nome" --descricao "Conversa sobre a ideia antes de construir." --porque "uso toda semana"
 ```
 
-Se a skill for para outra IA, acrescente `--ia gemini`. Sem isso, vai para o Claude. Depois, envie:
+Se a skill for para outra IA, acrescente `--ia gemini`. Sem isso, vai para o Claude. Para criar um tema, basta escrever um nome novo, como `--tema "Música"`. Depois, envie:
 
 ```powershell
 git add -A
@@ -117,13 +117,15 @@ skills | plugins | configs  /  tema  /  ia  /  item
 | `dados.js` | A lista que a página lê. É gerada, não edite |
 | `adicionar.cjs` | Baixa uma skill do GitHub e coloca no lugar certo |
 | `build.cjs` | Lê as pastas e atualiza a página. Rode com `node build.cjs` |
+| `temas.js` | Cor, textura e desenho de cada tema |
+| `temas.json` | Nome dos temas novos, com acentos |
 | `descricoes.json` | Descrição curta de cada skill, em português |
 | `indicacoes.json` | Quem indicou, quando e por quê. Edite aqui para corrigir |
 | `origens.json` | Repositório, curtidas e data de lançamento |
 
 - **Plugin ou configuração:** crie a pasta à mão, com um `README.md`. A primeira linha vira a descrição. Depois rode `node build.cjs "Seu nome"`.
 - **Curtidas:** são do repositório inteiro, não de cada skill, e são atualizadas no máximo uma vez por dia, quando o `build.cjs` roda.
-- **Tema novo:** é só criar a pasta. Para dar cor e desenho, edite `TEMAS` no `index.html`.
+- **Tema novo:** a pasta ganha cor, textura e desenho sozinha. Já existem visuais prontos para Música, Vídeo, Foto, Finanças, Jogos, Marketing, Dados, Segurança, Estudo, Saúde, Receitas, Viagem, Ciência, 3D, Web e Negócios, escolhidos pelo nome do tema. Qualquer outro nome ganha um bloco com a inicial. Para desenhar um próprio, edite `temas.js`.
 - **Rede de casa:** copie esta pasta para uma pasta compartilhada e abra o `index.html` por ela. Não precisa de servidor web.
 
 **Nunca coloque aqui:** senhas, chaves de API, `auth.json` ou arquivos de login. Este repositório é público.

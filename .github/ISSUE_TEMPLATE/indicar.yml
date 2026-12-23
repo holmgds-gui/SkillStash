@@ -26,9 +26,16 @@ body:
     id: tema
     attributes:
       label: Tema
-      options: [Design, Código, Agentes, Planejamento, Escrita, Documentos, Dia a dia, Geral]
+      description: Se nenhum combinar, escolha a última opção e escreva o tema novo logo abaixo.
+      options: [Design, Código, Agentes, Planejamento, Escrita, Documentos, Dia a dia, Geral, Outro (criar um tema novo)]
     validations:
       required: true
+  - type: input
+    id: temanovo
+    attributes:
+      label: Nome do tema novo
+      description: Só se você escolheu "Outro". A pasta nova é criada sozinha, com cor e desenho do tema.
+      placeholder: Música
   - type: dropdown
     id: ia
     attributes:

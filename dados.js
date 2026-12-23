@@ -1400,5 +1400,6 @@ window.BIBLIOTECA = {
     "configs/geral/gemini/ponte-com-claude/README.md"
    ]
   }
- }
+ },
+ "temas": {}
 }

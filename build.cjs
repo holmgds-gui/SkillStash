@@ -79,7 +79,7 @@ async function principal() {
   if (porque && !novos) console.warn('Aviso: a frase não foi usada, porque não há item novo. Para um item antigo, edite "porque" em indicacoes.json.')
   writeFileSync(join(raiz, 'indicacoes.json'), JSON.stringify(indicacoes, null, 1) + '\n')
   writeFileSync(join(raiz, 'origens.json'), JSON.stringify(origens, null, 1) + '\n')
-  writeFileSync(join(raiz, 'dados.js'), `window.BIBLIOTECA = ${JSON.stringify({ pastas, itens }, null, 1)}\n`)
+  writeFileSync(join(raiz, 'dados.js'), `window.BIBLIOTECA = ${JSON.stringify({ pastas, itens, temas: JSON.parse(ler('temas.json')) }, null, 1)}\n`)
   console.log(`${Object.keys(itens).length} itens em dados.js`)
 }
 principal()

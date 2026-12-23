@@ -27,7 +27,7 @@ function lerPedido(texto) {
     const resposta = resto.join(' ').replace(/\s+/g, ' ').trim()
     r[pergunta.trim()] = resposta === '_No response_' ? '' : resposta
   }
-  return { link: r['Link da skill no GitHub'], nome: r['Seu nome'], tema: r['Tema'], ia: r['Para qual IA?'], descricao: r['O que ela faz?'], porque: r['Por que você indica?'] }
+  return { link: r['Link da skill no GitHub'], nome: r['Seu nome'], tema: r['Tema']?.startsWith('Outro') ? r['Nome do tema novo'] : r['Tema'], ia: r['Para qual IA?'], descricao: r['O que ela faz?'], porque: r['Por que você indica?'] }
 }
 function lerComando(args) {
   const d = { link: args[0] }
@@ -43,6 +43,7 @@ assert.throws(() => lerLink('https://exemplo.com/a/b'))
 assert.throws(() => lerLink('https://github.com/a/b/tree/main/../../x'))
 assert.throws(() => lerLink('https://github.com/a/b/tree/--upload-pack=x/y'))
 assert.equal(lerPedido('### Seu nome\n\nZé\n\n### Tema\n\ndesign').tema, 'design')
+assert.equal(lerPedido('### Tema\n\nOutro (criar um tema novo)\n\n### Nome do tema novo\n\nMúsica').tema, 'Música')
 
 const idSimples = t => (t ?? '').normalize('NFD').replace(/\p{M}/gu, '').trim().toLowerCase().replace(/\s+/g, '-')
 const editarJson = (arquivo, mudar) => {
@@ -63,9 +64,11 @@ function adicionar({ link, nome, tema, ia, descricao, porque }) {
   if (!link) throw new Error('Faltou o link da skill.')
   if (!nome?.trim()) throw new Error('Faltou o seu nome.')
   const { repo, branch, pasta } = lerLink(link)
+  const nomeTema = (tema ?? '').replace(/\s+/g, ' ').trim()
   tema = idSimples(tema)
   ia = idSimples(ia) || 'claude'
-  if (!SIMPLES.test(tema)) throw new Error('Faltou o tema, ou ele tem símbolos. Exemplo: design')
+  if (!SIMPLES.test(tema)) throw new Error('Faltou o tema, ou ele tem símbolos. Exemplo: Design')
+  if (tema.length > 30 || tema === 'indicar') throw new Error('Escolha outro nome para o tema, com até 30 letras.')
   if (!SIMPLES.test(ia)) throw new Error('O nome da IA tem símbolos. Exemplo: claude')
 
   const temp = mkdtempSync(join(tmpdir(), 'skillstash-'))
@@ -103,6 +106,8 @@ function adicionar({ link, nome, tema, ia, descricao, porque }) {
       mkdirSync(join(raiz, destino), { recursive: true })
       writeFileSync(join(raiz, destino, 'README.md'), `${descricao?.trim() || `Skill ${id}.`}\n\nPegue no repositório original:\nhttps://github.com/${repo}/tree/HEAD/${origem}\n\nOs arquivos não estão aqui porque o repositório não tem licença aberta.\n`)
     }
+    // Guarda o nome com acentos e maiúsculas; a pasta usa só letras simples.
+    if (nomeTema !== tema) editarJson('temas.json', j => { j[tema] ??= nomeTema[0].toUpperCase() + nomeTema.slice(1) })
     editarJson('origens.json', j => { j.itens[`skills/${id}`] ??= { repo, pasta: origem } })
     execFileSync(process.execPath, [join(raiz, 'build.cjs'), nome.trim(), ...(porque?.trim() ? ['--porque', porque.trim()] : [])], { stdio: 'inherit' })
     return `Pronto! ${id} entrou em ${destino}${propria || geral ? '' : ' como ficha, porque o repositório original não tem licença'}.`
